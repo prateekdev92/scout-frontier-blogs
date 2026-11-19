@@ -1,0 +1,1 @@
+# Exercise to Ideat on Notion & Priotize
