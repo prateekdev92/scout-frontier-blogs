@@ -1,0 +1,5 @@
+- Ralph: Prd.json is the plan, progress.txt is the lab notes, AGENTS.md is the rolling rulebook
+-  Anthropic’s framing: every component in a harness encodes an assumption about what the model can’t do on its own.
+-  Composer 2 (Cursor's proprietary frontier coding model that ships in Cursor 3)
+- Google Agent Platform Memory Bank lets you dynamically generate long-term memories based on conversations between the user and your agent. These memories are personalized information that persists across multiple sessions, enabling your agent to adapt and personalize responses for context and continuity.
+- The exact code responsible for autonomous execution is the while True loop in agent.py, inside run_autonomous_agent()

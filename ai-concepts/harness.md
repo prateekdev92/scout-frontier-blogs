@@ -36,7 +36,6 @@ Source: [https://addyosmani.com/blog/agent-harness-engineering/](https://addyosm
   - **Planning** is when the model decomposes a goal into a sequence of steps, usually into a plan file on disk. The harness supports this with prompting and reminders about how to use the plan file.
 - Hook
   - A hook is a script that runs at a specific lifecycle point: before a tool call, after a file edit, before commit, on session start. They’re the right place for things the agent should never forget but often does. Run typecheck and lint and tests after every edit and surface failures. Block destructive bash (`rm -rf`, `git push --force`, `DROP TABLE`). Require approval before opening a PR or pushing to `main`. Auto-format on write so the agent doesn’t waste tokens on whitespace.
-
 - Harness getting absorbed in the model
   - ![The model-harness training loop. A useful primitive is discovered in the harness, standardized into the product, used when training the next generation of models, and the next model improves at using that primitive. Cycle repeats.](https://addyosmani.com/assets/images/harness-training-loop.jpeg)
 - Example
@@ -56,3 +55,9 @@ Source: [https://www.anthropic.com/research/effective-harnesses-for-long-running
 - We addressed these problems using a two-part solution:
   1. Initializer agent: The very first agent session uses a specialized prompt that asks the model to set up the initial environment: an `init.sh` script, a claude-progress.txt file that keeps a log of what agents have done, and an initial git commit that shows what files were added.
   2. Coding agent: Every subsequent session asks the model to make incremental progress, then leave structured updates.[1](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents?utm_source=chatgpt.com#footnote-1)
+
+
+
+## Glean
+
+Decomposition of task like compliance with several requirements, each done in isolatedcontext by sub-agents and reporting to orchestrator. Programatic tool calling, Compaction preserve state keeping small and Progressive disclosure for tools & skills.

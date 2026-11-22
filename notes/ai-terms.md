@@ -1,0 +1,12 @@
+- Probabilistic predective analytics
+- rubric
+- compaction
+- decompose
+- spec over prd, app_spec.txt
+- grep
+- while true - autonomous agents
+- scout
+    - Scout generally refers to an agent or capability that explores, searches, discovers and gathers information before the main agent takes action.
+- stream
+    - streaming is used to deliver the model's response incrementally rather than waiting for the entire response or task to finish.
+
