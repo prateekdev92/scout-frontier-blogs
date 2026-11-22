@@ -1,0 +1,7 @@
+- Probabilistic predective analytics
+- rubric
+- compaction
+- decompose
+- spec over prd, app_spec.txt
+- grep
+- while true - autonomous agents

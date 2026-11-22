@@ -1,4 +1,4 @@
-# 
+### examples: https://github.com/borghei/Claude-Skills/blob/main/evals/ai-feature-prd/rubric.json
 
 ## From fundamentals to agent evaluation and DeepEval implementation
 

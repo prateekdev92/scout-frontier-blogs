@@ -1,3 +1,5 @@
+Source: [https://chatgpt.com/g/g-p-6a53e4cdacac81918a278058bfe33d10-deepai/c/6afa1a11-ec68-83e8-8e20-121ad68a5b1e](https://chatgpt.com/g/g-p-6a53e4cdacac81918a278058bfe33d10-deepai/c/6afa1a11-ec68-83e8-8e20-121ad68a5b1e)
+
 | **Chatbot** | **Cline** |
 | --- | --- |
 | Generates code | Edits actual files |
@@ -249,9 +251,13 @@ Two metrics help us understand reliability.
 
 For example, if each run independently has a 70% success probability:
 
-\[ pass@3 = 1-(1-0.7)^3 = 97.3\% \]
+\[
+pass@3 = 1-(1-0.7)^3 = 97.3\%
+\]
 
-\[ pass^3 = 0.7^3 = 34.3\% \]
+\[
+pass^3 = 0.7^3 = 34.3\%
+\]
 
 This is an important product insight.
 
@@ -346,6 +352,7 @@ Completed / failed / aborted, output and usage.
 **Actual Agent Runtime lifecycle**
 
 1. **Initialize**
+
 ensureInitialized()
 Register tools, initialize plugins and register hooks.
 2. **Start run**
