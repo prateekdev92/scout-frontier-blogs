@@ -1,6 +1,0 @@
-- https://addyosmani.com/blog/
-- https://www.anthropic.com/research
-- https://cursor.com/blog
-- github.com/Shubhamsaboo/
-- github.com/borghei/Claude-Skills/tree/main
-- 
