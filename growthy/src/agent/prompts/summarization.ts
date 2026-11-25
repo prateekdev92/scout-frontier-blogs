@@ -1,0 +1,1 @@
+export const SUMMARIZATION_PROMPT = `Use only the given title, source, date, excerpt, and URL. Provide a concise factual summary and a clearly marked analysis of why the development matters. State when the excerpt does not contain enough evidence for technical details.`;

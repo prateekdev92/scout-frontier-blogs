@@ -1,0 +1,1 @@
+export default function Home() { return <main><div className="eyebrow">GROWTHY · AI NEWS SCOUT</div><h1>Current AI developments,<br/>grounded in the sources.</h1><p>Mention GrowthY in Slack to research recent announcements from Anthropic, OpenAI, Cursor, and Hacker News.</p><a href="/api/health">Service status</a></main>; }

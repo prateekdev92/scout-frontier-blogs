@@ -1,0 +1,37 @@
+{
+  "name": "growthy",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "evals": "tsx scripts/run-evals.ts",
+    "dev:slack": "tsx scripts/slack-socket-mode.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.0.0",
+    "@langchain/openai": "^1.0.0",
+    "@slack/bolt": "^5.1.0",
+    "@supabase/supabase-js": "^2.57.0",
+    "@vercel/functions": "^2.2.12",
+    "langchain": "^1.0.0",
+    "next": "^15.5.0",
+    "openai": "^5.20.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@next/env": "^15.5.29",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  },
+  "packageManager": "pnpm@10.15.0",
+  "type": "module"
+}

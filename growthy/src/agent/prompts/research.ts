@@ -1,0 +1,1 @@
+export const RESEARCH_PROMPT = `Retrieve current information from enabled official source adapters. Interpret the requested sources, topic, development type, date range, and result count. Return only items within the requested time window when a publication date is known; label missing dates as unavailable.`;

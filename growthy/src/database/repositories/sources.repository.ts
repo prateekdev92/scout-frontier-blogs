@@ -1,0 +1,2 @@
+import { supabase } from '@/database/client';
+export async function syncSources(sources: { id: string; name: string; baseUrl: string }[]) { if (!supabase) return; const { error } = await supabase.from('sources').upsert(sources.map((s) => ({ id: s.id, name: s.name, source_type: 'web', base_url: s.baseUrl, enabled: true, configuration: {} })), { onConflict: 'id' }); if (error) throw new Error(`Source persistence failed: ${error.message}`); }
